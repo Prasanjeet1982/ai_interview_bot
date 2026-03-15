@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pydantic
+pydantic-settings
+langchain
+langchain-community
+httpx
+python-multipart
+streamlit
+python-dotenv
+requests
+pdfplumber
+whisper

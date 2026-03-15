@@ -1,0 +1,66 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+
+# Logs
+
+*.log
+
+# Environment variables
+
+.env
+.env.*
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Python testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+
+.streamlit/
+
+# Jupyter notebooks
+
+.ipynb_checkpoints/
+
+# Model artifacts / local AI models
+
+models/
+*.bin
+*.pt
+*.gguf
+
+# Ollama local cache (optional)
+
+.ollama/
+
+# Temporary files
+
+tmp/
+temp/
